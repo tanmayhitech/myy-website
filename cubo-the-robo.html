@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Cubo the Robo | Proactive Intrusion Detection System by Tanmay Yadav</title>
+  <meta name="description" content="Cubo the Robo is a proactive intrusion detection system designed by Tanmay Yadav to detect unauthorized physical access in real time using hardware-first security.">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Site CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-white text-slate-900 overflow-x-hidden">
+
+  <!-- Minimal Mobile Header -->
+  <header class="lg:hidden fixed top-0 left-0 right-0 bg-white border-b border-slate-200 z-[200]">
+    <div class="flex items-center justify-center h-14">
+      <a href="index.html" class="text-[11px] font-black uppercase tracking-[0.4em]">
+        Home
+      </a>
+    </div>
+  </header>
+
+  <main class="pt-16 lg:pt-0 lg:pl-20">
+    <div class="max-w-screen-xl mx-auto px-8 md:px-16 lg:px-24">
+
+      <aside class="hidden lg:flex fixed left-0 top-0 h-full w-20 border-r border-slate-200 bg-white flex-col items-center justify-between py-12 z-[100]">
+    <div class="rail-text font-black tracking-[0.4em] text-[10px] uppercase text-slate-900">
+      TANMAY YADAV
+    </div>
+    <nav class="flex flex-col gap-12 rail-text">
+      <a href="about.html" class="text-[10px] font-bold uppercase tracking-[0.3em] text-slate-700 hover:text-blue-700 transition-colors">About</a>
+      <a href="index.html" class="text-[10px] font-bold uppercase tracking-[0.3em] text-slate-700 hover:text-blue-700 transition-colors">Home</a>
+      <a href="loozars.html" class="text-[10px] font-bold uppercase tracking-[0.3em] text-slate-700 hover:text-blue-700 transition-colors">Loozars</a>
+    </nav>
+    <div class="w-px h-16 bg-slate-900"></div>
+      </aside>
+
+      <!-- HERO -->
+      <section class="min-h-[80vh] flex flex-col justify-center reveal">
+        <span class="text-[11px] font-black uppercase tracking-[0.4em] text-slate-700 mb-6">
+          Hardware Innovation · 2025
+        </span>
+
+        <h1 class="text-5xl md:text-7xl lg:text-8xl font-black tracking-tighter leading-[0.9] mb-8">
+          Cubo the Robo
+        </h1>
+
+        <p class="text-xl md:text-2xl text-slate-700 font-light max-w-3xl">
+          A proactive intrusion detection system designed to alert owners at the exact moment
+          unauthorized physical access occurs — before loss happens.
+        </p>
+      </section>
+
+      <!-- IMAGE -->
+      <section class="my-32 reveal">
+        <div class="aspect-video bg-slate-100 overflow-hidden">
+          <img src="assets/images/cubo-prototype.jpeg"
+               alt="Cubo the Robo prototype hardware"
+               class="w-full h-full object-cover">
+        </div>
+      </section>
+
+      <!-- PROBLEM -->
+      <section class="mb-40 reveal">
+        <h2 class="text-[11px] font-black uppercase tracking-[0.5em] text-slate-800 mb-8">
+          The Problem
+        </h2>
+        <p class="text-xl text-slate-700 max-w-3xl leading-relaxed">
+          Traditional surveillance systems are passive. Cameras record theft,
+          but they do not prevent it. In small shops and local environments,
+          unauthorized access to drawers and lockers often goes unnoticed
+          until damage is already done.
+        </p>
+      </section>
+
+      <!-- SOLUTION -->
+      <section class="mb-40 reveal">
+        <h2 class="text-[11px] font-black uppercase tracking-[0.5em] text-slate-800 mb-8">
+          The Solution
+        </h2>
+        <p class="text-xl text-slate-700 max-w-3xl leading-relaxed">
+          Cubo introduces awareness at the moment of access.
+          The system detects physical intrusion in real time and immediately
+          notifies the owner via Telegram alerts, enabling instant response.
+        </p>
+      </section>
+
+      <!-- REAL WORLD -->
+      <section class="mb-40 reveal bg-slate-50 p-10 md:p-16 border-l-4 border-slate-900">
+        <h2 class="text-[11px] font-black uppercase tracking-[0.5em] text-slate-800 mb-6">
+          Real-World Scenario
+        </h2>
+        <p class="text-lg text-slate-700 leading-relaxed italic max-w-3xl">
+          In a typical local shop, small amounts are often taken unnoticed.
+          Cubo detects the drawer opening instantly, sends an alert,
+          and allows the owner to verify the event immediately.
+        </p>
+      </section>
+
+      <!-- TECH STACK -->
+      <section class="mb-40 reveal">
+        <h2 class="text-[11px] font-black uppercase tracking-[0.5em] text-slate-800 mb-10">
+          Core Technology
+        </h2>
+
+        <ul class="grid grid-cols-1 md:grid-cols-2 gap-6 text-slate-700 font-medium">
+          <li>• Arduino-based microcontroller logic</li>
+          <li>• Ultrasonic distance sensing</li>
+          <li>• Real-time Telegram bot alerts</li>
+          <li>• Hardware-first security approach</li>
+        </ul>
+      </section>
+
+      <!-- FUTURE -->
+      <section class="mb-48 reveal">
+        <h2 class="text-[11px] font-black uppercase tracking-[0.5em] text-slate-800 mb-10">
+          Future Roadmap
+        </h2>
+
+        <ul class="space-y-4 text-lg text-slate-700">
+          <li>• On-device camera integration</li>
+          <li>• GSM / SIM-based connectivity</li>
+          <li>• Cloud-based intrusion logs</li>
+          <li>• AI-based access pattern recognition</li>
+        </ul>
+      </section>
+
+      <!-- BACK -->
+      <footer class="pb-24 border-t border-slate-200 pt-16">
+        <a href="index.html"
+           class="text-[10px] font-black uppercase tracking-[0.3em] border-b-2 border-slate-900 pb-1 hover:text-blue-700">
+          ← Back to Home
+        </a>
+      </footer>
+
+    </div>
+  </main>
+
+  <script src="js/reveal.js"></script>
+</body>
+</html>
